@@ -28,10 +28,10 @@
                     <img src="assets/heart.png" alt="" class="w-7 h-7">
                 </div>
                 <div class="flex gap-2 items-center bg-[#41ff6b1a] font-black py-3 px-5 rounded-3xl">
-                    <p>100</p>
+                    <p id="coin-count">100</p>
                     <img src="assets/coin.png" alt="" class="w-6 h-6">
                 </div>
-                <div class="bg-[#00a63e] text-white py-3 px-9 rounded-3xl"><p>0 copy</p></div>
+                <div class="bg-[#00a63e] text-white py-3 px-9 rounded-3xl"><p><span id="copy-count">0</span> copy</p></div>
             </div>
         </nav>
         <!-- navbar closed -->
@@ -58,18 +58,18 @@
                         </div>
                         <span><i id="heart-1" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">জাতীয় জরুরি সেবা</h2>
-                    <p class="text-[#5c5c5c]">National Emergency</p>
-                    <h2 class="text-3xl font-bold mt-6">999</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">জাতীয় জরুরি সেবা</h2>
+                    <p class="service-name-en text-[#5c5c5c]">National Emergency Service</p>
+                    <h2 class="number text-3xl font-bold mt-6">999</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">সার্বজনীন</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] md:px-[60px] px-7 py-2 md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] md:px-[60px] px-7 py-2 md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -82,19 +82,19 @@
                         </div>
                         <span><i id="heart-2" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">পুলিশ</h2>
-                    <p class="text-[#5c5c5c]">Police</p>
-                    <h2 class="text-3xl font-bold mt-6">999</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">পুলিশ</h2>
+                    <p class="service-name-en text-[#5c5c5c]">Police</p>
+                    <h2 class="number text-3xl font-bold mt-6">999</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">পুলিশ</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
-                            <span><i class="fa-solid fa-phone"></i></span>
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                            <span><i id="callIcon" class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
                     </div>
@@ -106,18 +106,18 @@
                         </div>
                         <span><i id="heart-3" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">ফায়ার সার্ভিস</h2>
-                    <p class="text-[#5c5c5c]">Fire Service</p>
-                    <h2 class="text-3xl font-bold mt-6">999</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">ফায়ার সার্ভিস</h2>
+                    <p class="service-name-en text-[#5c5c5c]">Fire Service</p>
+                    <h2 class="number text-3xl font-bold mt-6">999</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">ফায়ার</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -130,18 +130,18 @@
                         </div>
                         <span><i id="heart-4" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">অ্যাম্বুলেন্স</h2>
-                    <p class="text-[#5c5c5c]">Ambulance</p>
-                    <h2 class="text-3xl font-bold mt-6">1994-999999</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">অ্যাম্বুলেন্স</h2>
+                    <p class="service-name-en text-[#5c5c5c]">Ambulance</p>
+                    <h2 class="number text-3xl font-bold mt-6">1994-999999</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">স্বাস্থ্য</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -154,18 +154,18 @@
                         </div>
                         <span><i id="heart-5" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">নারী ও শিশু সহায়তা</h2>
-                    <p class="text-[#5c5c5c]">Women & Child Helpline</p>
-                    <h2 class="text-3xl font-bold mt-6">109</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">নারী ও শিশু সহায়তা</h2>
+                    <p class="service-name-en text-[#5c5c5c]">Women & Child Helpline</p>
+                    <h2 class="number text-3xl font-bold mt-6">109</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">সহায়তা</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -178,18 +178,18 @@
                         </div>
                         <span><i id="heart-6" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">দুদক</h2>
-                    <p class="text-[#5c5c5c]">Anti-Corruption</p>
-                    <h2 class="text-3xl font-bold mt-6">106</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">দুদক</h2>
+                    <p class="service-name-en text-[#5c5c5c]">Anti-Corruption</p>
+                    <h2 class="number text-3xl font-bold mt-6">106</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">সরকারি</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -202,18 +202,18 @@
                         </div>
                         <span><i id="heart-7" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">বিদ্যুৎ বিভ্রাট</h2>
-                    <p class="text-[#5c5c5c]">NElectricity Outage</p>
-                    <h2 class="text-3xl font-bold mt-6">16216</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">বিদ্যুৎ বিভ্রাট</h2>
+                    <p class="service-name-en text-[#5c5c5c]">NElectricity Outage</p>
+                    <h2 class="number text-3xl font-bold mt-6">16216</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">বিদ্যুৎ</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -226,18 +226,18 @@
                         </div>
                         <span><i id="heart-8" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">ব্র্যাক</h2>
-                    <p class="text-[#5c5c5c]">Brac</p>
-                    <h2 class="text-3xl font-bold mt-6">16445</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">ব্র্যাক</h2>
+                    <p class="service-name-en text-[#5c5c5c]">Brac</p>
+                    <h2 class="number text-3xl font-bold mt-6">16445</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">এনজিও</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -250,18 +250,18 @@
                         </div>
                         <span><i id="heart-9" class="fa-regular fa-heart text-2xl p-5"></i></span>
                     </div>
-                    <h2 class="text-2xl font-bold">বাংলাদেশ রেলওয়ে</h2>
-                    <p class="text-[#5c5c5c]">Bangladesh Railway</p>
-                    <h2 class="text-3xl font-bold mt-6">163</h2>
+                    <h2 class="service-name-bn text-2xl font-bold">বাংলাদেশ রেলওয়ে</h2>
+                    <p class="service-name-en text-[#5c5c5c]">Bangladesh Railway</p>
+                    <h2 class="number text-3xl font-bold mt-6">163</h2>
                     <div class="bg-[#f2f2f2] px-4 py-[6px] w-fit rounded-2xl">
                         <p class="text-[#5c5c5c]">পরিবহন</p>
                     </div>
                     <div class="flex justify-between mt-6">
-                        <div class="flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="copy-btn flex gap-2 text-[#5c5c5c] border border-solid border-[#5c5c5c] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-regular fa-copy"></i></span>
                             <p>Copy</p>
                         </div>
-                        <div class="flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
+                        <div class="call-btn flex gap-2 text-white bg-[#00a63e] px-7 py-2 md:px-[60px] md:py-[10px] rounded-lg">
                             <span><i class="fa-solid fa-phone"></i></span>
                             <p>Call</p>
                         </div>
@@ -275,9 +275,12 @@
                         <span><i class="fa-regular fa-clock"></i></span>
                         <p class="text-xl font-semibold">Call History</p>
                     </div>
-                    <div class="bg-[#00a63e] py-3 px-9 rounded-3xl"">
+                    <div id="clear-btn" class="bg-[#00a63e] py-3 px-9 rounded-3xl"">
                         <p class="text-white">Clear</p>
                     </div>
+                </div>
+                <div id="history-card-container">
+                    
                 </div>
             </div> 
         </div>
